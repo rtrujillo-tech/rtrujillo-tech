@@ -7,10 +7,6 @@ Also a huge homelabbing addict, I develop and maintain the [ror2dle webapp](http
 
 Planning to perfect my CUDA and learn Verilog over winter break as I prep for the new semester
 
-Fun facts about me:
- Learning Mandarin
- Dual-GPU Desktop
-
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/raul-trujillo-487924428/) 
 
